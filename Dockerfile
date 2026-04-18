@@ -20,4 +20,5 @@ EXPOSE 8000
 
 CMD ["supergateway", \
      "--stdio", "/app/github-mcp-server stdio", \
-     "--port", "8000"]
+     "--port", "8000", \
+     "--cors"]
